@@ -1,0 +1,9 @@
+---
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/autopilot-motion.css';
+import '../styles/site.css';
+import '../styles/shared.css';
+const {title} = Astro.props;
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{title}</title><link rel="icon" href="/assets/img/optimized/logo-mark-128.webp"/></head><body class="content-page"><a class="skip" href="#main">Skip to content</a><SiteHeader/><main id="main" class="content-main wrap"><slot/></main><SiteFooter/></body></html>
